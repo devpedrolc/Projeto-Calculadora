@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(#3e161614);
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.calculator {
+    width: 100%;
+    max-width: 400px;
+    background-color: #1a1a2e;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+.display {
+    padding: 25px 20px;
+    text-align: right;
+    background-color: #16213e;
+    color: white;
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.previous-operand {
+    font-size: 1.2rem;
+    color: rgba(255, 255, 255, 0.7);
+    min-height: 28px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.current-operand {
+    font-size: 2.5rem;
+    font-weight: 500;
+    margin-top: 10px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background-color: #0f3460;
+}
+
+button {
+    border: none;
+    padding: 20px;
+    font-size: 1.3rem;
+    background-color: #1a1a2e;
+    color: white;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    outline: none;
+}
+
+button:hover {
+    background-color: #2a2a3e;
+}
+
+button:active {
+    background-color: #3a3a4e;
+    transform: scale(0.95);
+}
+
+.btn-operator {
+    background-color: #0f3460;
+    color: #4cc9f0;
+    font-weight: bold;
+}
+
+.btn-operator:hover {
+    background-color: #1f4470;
+}
+
+.btn-equals {
+    background-color: #4cc9f0;
+    color: #1a1a2e;
+    grid-column: span 2;
+    font-weight: bold;
+}
+
+.btn-equals:hover {
+    background-color: #5cd9ff;
+}
+
+.btn-clear,
+.btn-delete {
+    background-color: #e94560;
+    font-weight: bold;
+}
+
+.btn-clear:hover,
+.btn-delete:hover {
+    background-color: #f95570;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    color: black;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+    .calculator {
+        max-width: 100%;
+    }
+
+    button {
+        padding: 18px;
+        font-size: 1.1rem;
+    }
+
+    .current-operand {
+        font-size: 2rem;
+    }
+
+    .display {
+        padding: 20px 15px;
+        min-height: 100px;
+    }
